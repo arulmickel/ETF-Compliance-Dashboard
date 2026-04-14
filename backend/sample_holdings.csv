@@ -1,0 +1,13 @@
+issuer_name,title_of_issue,cusip,lei,balance,units,currency,value_usd,percentage_of_nav,asset_category,issuer_category,investment_country,is_restricted,fair_value_level
+Apple Inc,Common Stock,037833100,,50000,SH,USD,12500000,2.5,EC,CORP,US,N,1
+Microsoft Corp,Common Stock,594918104,,30000,SH,USD,12600000,2.52,EC,CORP,US,N,1
+Amazon.com Inc,Common Stock,023135106,,8000,SH,USD,14400000,2.88,EC,CORP,US,N,1
+NVIDIA Corp,Common Stock,67066G104,,15000,SH,USD,18000000,3.6,EC,CORP,US,N,1
+Alphabet Inc,Class A,02079K305,,20000,SH,USD,3400000,0.68,EC,CORP,US,N,1
+Tesla Inc,Common Stock,88160R101,,25000,SH,USD,6250000,1.25,EC,CORP,US,N,1
+JPMorgan Chase,Common Stock,46625H100,,40000,SH,USD,8800000,1.76,EC,FIN,US,N,1
+US Treasury Bond,2.5% 2030,912810SZ,,10000000,PA,USD,9800000,1.96,DBT,USG,US,N,1
+Invalid Corp,Bad Stock,123,,-500,SH,USD,-25000,150,EC,CORP,US,N,4
+,Missing Issuer,111222333,,1000,SH,USD,50000,0.01,,CORP,US,N,1
+Samsung Electronics,GDR,796050200,988400LN8H9CQ20OCH75,5000,SH,KRW,2500000,0.5,EC,CORP,KR,N,2
+Bad LEI Company,Preferred,555666777,SHORT_LEI,2000,SH,USDX,100000,0.02,EC,CORP,US,N,2
