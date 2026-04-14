@@ -6,13 +6,13 @@ A full-stack demo application automating SEC N-Port filing workflows with audit-
 
 ## Features
 
-- **Filing Management** — Create, validate, approve/reject, and simulate SEC EDGAR submissions for N-Port filings
-- **Automated Data Validation** — 10 built-in SEC N-Port validation rules (CUSIP format, value ranges, required fields, LEI format, etc.)
-- **Exception Queue** — Severity-based exception tracking (error/warning/info) with resolve workflow
-- **Permissioned Approval Workflow** — Role-based access (analyst, compliance officer, admin) with approval/rejection and evidence capture
-- **Audit Trail** — Complete logging of every action: who did what, when, and why
-- **Holdings Management** — CSV upload, fund-level views, and per-filing breakdowns
-- **Dashboard** — Real-time stats, filing status breakdown, and recent activity feed
+- **Filing Management** - Create, validate, approve/reject, and simulate SEC EDGAR submissions for N-Port filings
+- **Automated Data Validation** - 10 built-in SEC N-Port validation rules (CUSIP format, value ranges, required fields, LEI format, etc.)
+- **Exception Queue** - Severity-based exception tracking (error/warning/info) with resolve workflow
+- **Permissioned Approval Workflow** - Role-based access (analyst, compliance officer, admin) with approval/rejection and evidence capture
+- **Audit Trail** - Complete logging of every action: who did what, when, and why
+- **Holdings Management** - CSV upload, fund-level views, and per-filing breakdowns
+- **Dashboard** - Real-time stats, filing status breakdown, and recent activity feed
 
 ## Quick Start
 
@@ -40,14 +40,14 @@ Frontend runs at `http://localhost:3000` with API proxy to Flask backend.
 
 ## Demo Workflow
 
-1. **Dashboard** — View overall filing status, exception counts, and recent activity
-2. **Filings → View "Corgi Growth ETF"** — See the draft filing with 15 holdings (some intentionally invalid)
-3. **Click "Run Validation"** — Triggers N-Port validation rules against all holdings. Exceptions appear.
-4. **Review Exceptions** — See errors (invalid CUSIP, negative values, missing fields) and warnings (bad LEI, invalid fair value level)
-5. **Resolve Exceptions** — Click "Resolve" on each exception after review
-6. **Approve Filing** — Once all errors are resolved, the filing moves to `pending_review`. Add a comment and approve.
-7. **Submit to EDGAR** — Simulate filing submission to SEC EDGAR
-8. **Audit Trail** — Every action is logged with user, timestamp, and details
+1. **Dashboard** - View overall filing status, exception counts, and recent activity
+2. **Filings → View "Corgi Growth ETF"** - See the draft filing with 15 holdings (some intentionally invalid)
+3. **Click "Run Validation"** - Triggers N-Port validation rules against all holdings. Exceptions appear.
+4. **Review Exceptions** - See errors (invalid CUSIP, negative values, missing fields) and warnings (bad LEI, invalid fair value level)
+5. **Resolve Exceptions** - Click "Resolve" on each exception after review
+6. **Approve Filing** - Once all errors are resolved, the filing moves to `pending_review`. Add a comment and approve.
+7. **Submit to EDGAR** - Simulate filing submission to SEC EDGAR
+8. **Audit Trail**- Every action is logged with user, timestamp, and details
 
 ## N-Port Validation Rules
 
